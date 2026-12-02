@@ -9,9 +9,12 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
+  /* Brand colors: change these three to re-color the whole site */
   :root {
-    --pink: #ff3d8b;
-    --hot: #ff7ab6;
+    --pink: #FFB4FA;
+    --blue: #6EF5FF;
+    --yellow: #FCFF6F;
+    --hot: var(--blue);
     --ink: #121014;
     --cream: #fff6ef;
   }
@@ -40,7 +43,7 @@
     animation: float 12s ease-in-out infinite;
   }
   .b1 { width: 340px; height: 340px; background: var(--pink); top: -80px; left: -80px; }
-  .b2 { width: 280px; height: 280px; background: #7a3dff; bottom: -60px; right: -60px; animation-delay: -6s; }
+  .b2 { width: 280px; height: 280px; background: var(--blue); bottom: -60px; right: -60px; animation-delay: -6s; }
   @keyframes float {
     0%, 100% { transform: translate(0, 0) scale(1); }
     50% { transform: translate(40px, 30px) scale(1.15); }
@@ -72,7 +75,7 @@
   }
   h1 .word { display: inline-block; animation: lift 2.4s ease-in-out infinite; }
   h1 .word:nth-child(2) { animation-delay: .2s; color: var(--pink); }
-  h1 .word:nth-child(3) { animation-delay: .4s; }
+  h1 .word:nth-child(3) { animation-delay: .4s; color: var(--blue); }
   @keyframes lift {
     0%, 60%, 100% { transform: translateY(0); }
     30% { transform: translateY(-14px); }
@@ -83,7 +86,7 @@
     font-size: clamp(26px, 6vw, 44px);
     letter-spacing: .08em;
     margin-top: 14px;
-    color: var(--hot);
+    color: var(--yellow);
   }
   .dots span { animation: blink 1.4s infinite; opacity: 0; }
   .dots span:nth-child(2) { animation-delay: .2s; }
@@ -104,7 +107,7 @@
     flex-shrink: 0;
     box-shadow: inset -4px 0 0 rgba(0,0,0,.2);
   }
-  .plate.small { width: 12px; height: 46px; background: var(--hot); }
+  .plate.small { width: 12px; height: 46px; background: var(--yellow); }
   .track {
     flex: 1;
     height: 16px;
@@ -117,7 +120,7 @@
   .fill {
     height: 100%;
     width: 0%;
-    background: linear-gradient(90deg, var(--pink), var(--hot));
+    background: linear-gradient(90deg, var(--pink), var(--blue));
     border-radius: 999px;
     transition: width .5s ease;
     position: relative;
@@ -140,7 +143,7 @@
     color: #cbbfc6;
     min-height: 20px;
   }
-  .pct { color: var(--pink); font-variant-numeric: tabular-nums; }
+  .pct { color: var(--yellow); font-variant-numeric: tabular-nums; }
 
   .sub {
     margin-top: 44px;

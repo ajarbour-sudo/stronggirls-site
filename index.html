@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Strong Girls Movement — Loading...</title>
+<meta name="description" content="Strong Girls Movement is loading. Something strong is coming.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --pink: #ff3d8b;
+    --hot: #ff7ab6;
+    --ink: #121014;
+    --cream: #fff6ef;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { height: 100%; }
+  body {
+    background: var(--ink);
+    color: var(--cream);
+    font-family: 'Inter', system-ui, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    text-align: center;
+    padding: 24px;
+    position: relative;
+  }
+  /* floating background blobs */
+  .blob {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(60px);
+    opacity: .35;
+    z-index: 0;
+    animation: float 12s ease-in-out infinite;
+  }
+  .b1 { width: 340px; height: 340px; background: var(--pink); top: -80px; left: -80px; }
+  .b2 { width: 280px; height: 280px; background: #7a3dff; bottom: -60px; right: -60px; animation-delay: -6s; }
+  @keyframes float {
+    0%, 100% { transform: translate(0, 0) scale(1); }
+    50% { transform: translate(40px, 30px) scale(1.15); }
+  }
+  main { position: relative; z-index: 1; width: 100%; max-width: 720px; }
+
+  .tag {
+    display: inline-block;
+    font-weight: 800;
+    font-size: 12px;
+    letter-spacing: .25em;
+    text-transform: uppercase;
+    color: var(--ink);
+    background: var(--pink);
+    padding: 6px 14px;
+    border-radius: 999px;
+    margin-bottom: 28px;
+    animation: pulse 1.6s ease-in-out infinite;
+  }
+  @keyframes pulse { 50% { transform: scale(1.06); } }
+
+  h1 {
+    font-family: 'Anton', Impact, sans-serif;
+    font-weight: 400;
+    font-size: clamp(48px, 12vw, 120px);
+    line-height: .92;
+    letter-spacing: .01em;
+    text-transform: uppercase;
+  }
+  h1 .word { display: inline-block; animation: lift 2.4s ease-in-out infinite; }
+  h1 .word:nth-child(2) { animation-delay: .2s; color: var(--pink); }
+  h1 .word:nth-child(3) { animation-delay: .4s; }
+  @keyframes lift {
+    0%, 60%, 100% { transform: translateY(0); }
+    30% { transform: translateY(-14px); }
+  }
+
+  .loading {
+    font-family: 'Anton', Impact, sans-serif;
+    font-size: clamp(26px, 6vw, 44px);
+    letter-spacing: .08em;
+    margin-top: 14px;
+    color: var(--hot);
+  }
+  .dots span { animation: blink 1.4s infinite; opacity: 0; }
+  .dots span:nth-child(2) { animation-delay: .2s; }
+  .dots span:nth-child(3) { animation-delay: .4s; }
+  @keyframes blink { 0%, 20% { opacity: 0; } 40%, 100% { opacity: 1; } }
+
+  /* barbell progress bar */
+  .bar-wrap {
+    margin: 44px auto 14px;
+    display: flex;
+    align-items: center;
+    max-width: 520px;
+  }
+  .plate {
+    width: 18px; height: 64px;
+    background: var(--pink);
+    border-radius: 5px;
+    flex-shrink: 0;
+    box-shadow: inset -4px 0 0 rgba(0,0,0,.2);
+  }
+  .plate.small { width: 12px; height: 46px; background: var(--hot); }
+  .track {
+    flex: 1;
+    height: 16px;
+    background: #2a2530;
+    border-radius: 999px;
+    overflow: hidden;
+    margin: 0 4px;
+    position: relative;
+  }
+  .fill {
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(90deg, var(--pink), var(--hot));
+    border-radius: 999px;
+    transition: width .5s ease;
+    position: relative;
+  }
+  .fill::after {
+    content: "";
+    position: absolute; inset: 0;
+    background: repeating-linear-gradient(45deg, rgba(255,255,255,.18) 0 8px, transparent 8px 16px);
+    animation: stripes 1s linear infinite;
+  }
+  @keyframes stripes { to { background-position: 32px 0; } }
+
+  .status {
+    display: flex;
+    justify-content: space-between;
+    max-width: 480px;
+    margin: 0 auto;
+    font-size: 14px;
+    font-weight: 600;
+    color: #cbbfc6;
+    min-height: 20px;
+  }
+  .pct { color: var(--pink); font-variant-numeric: tabular-nums; }
+
+  .sub {
+    margin-top: 44px;
+    font-size: 16px;
+    color: #a89ca3;
+  }
+  .sub strong { color: var(--cream); }
+  .ig {
+    display: inline-block;
+    margin-top: 18px;
+    color: var(--cream);
+    text-decoration: none;
+    font-weight: 800;
+    border-bottom: 2px solid var(--pink);
+    padding-bottom: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation: none !important; transition: none !important; }
+  }
+</style>
+</head>
+<body>
+  <div class="blob b1"></div>
+  <div class="blob b2"></div>
+
+  <main>
+    <div class="tag">Coming soon</div>
+
+    <h1>
+      <span class="word">Strong</span>
+      <span class="word">Girls</span>
+      <span class="word">Movement</span>
+    </h1>
+    <div class="loading">is loading<span class="dots"><span>.</span><span>.</span><span>.</span></span></div>
+
+    <div class="bar-wrap" aria-hidden="true">
+      <div class="plate"></div><div class="plate small"></div>
+      <div class="track"><div class="fill" id="fill"></div></div>
+      <div class="plate small"></div><div class="plate"></div>
+    </div>
+    <div class="status">
+      <span id="msg">Chalking up...</span>
+      <span class="pct" id="pct">0%</span>
+    </div>
+
+    <p class="sub">Something <strong>strong</strong> is on the way. Check back soon.</p>
+  </main>
+
+<script>
+  const msgs = [
+    "Chalking up...",
+    "Loading the barbell...",
+    "Adding plates...",
+    "Finding the perfect playlist...",
+    "Hyping up the squad...",
+    "Warming up...",
+    "Just one more rep...",
+    "Hitting a new PR...",
+    "Flexing...",
+    "Almost there. Don't drop the bar..."
+  ];
+  const fill = document.getElementById('fill');
+  const pct = document.getElementById('pct');
+  const msg = document.getElementById('msg');
+  let p = 0, i = 0;
+
+  function tick() {
+    // climbs fast, slows near the top, never quite finishes... then resets
+    p += Math.max(1, Math.round((100 - p) * (0.06 + Math.random() * 0.08)));
+    if (p >= 99) {
+      p = 99;
+      fill.style.width = p + '%';
+      pct.textContent = p + '%';
+      msg.textContent = "Okay, ONE more rep...";
+      setTimeout(() => { p = 0; i = 0; tick(); }, 2200);
+      return;
+    }
+    fill.style.width = p + '%';
+    pct.textContent = p + '%';
+    if (Math.random() < 0.5) { i = (i + 1) % (msgs.length - 1); msg.textContent = msgs[i]; }
+    setTimeout(tick, 500 + Math.random() * 600);
+  }
+  setTimeout(tick, 400);
+</script>
+</body>
+</html>

@@ -19,7 +19,8 @@
     --cream: #fff6ef;
   }
   * { box-sizing: border-box; margin: 0; padding: 0; }
-  html, body { height: 100%; }
+  html, body { min-height: 100%; }
+  body { min-height: 100vh; }
   body {
     background: var(--ink);
     color: var(--cream);
@@ -161,6 +162,54 @@
     padding-bottom: 2px;
   }
 
+  /* "while you wait" trial card */
+  .wait {
+    margin: 40px auto 0;
+    max-width: 460px;
+    padding: 26px 24px 28px;
+    border-radius: 22px;
+    background: rgba(255,255,255,.04);
+    border: 2px dashed var(--pink);
+    position: relative;
+  }
+  .wait-tag {
+    position: absolute;
+    top: -14px; left: 50%;
+    transform: translateX(-50%) rotate(-3deg);
+    background: var(--yellow);
+    color: var(--ink);
+    font-weight: 800;
+    font-size: 12px;
+    letter-spacing: .15em;
+    text-transform: uppercase;
+    padding: 5px 12px;
+    border-radius: 6px;
+    white-space: nowrap;
+  }
+  .wait p { font-size: 16px; color: #d9cfd5; line-height: 1.5; margin-bottom: 20px; }
+  .wait p strong { color: var(--cream); }
+  .cta {
+    display: inline-block;
+    background: var(--pink);
+    color: var(--ink);
+    font-family: 'Anton', Impact, sans-serif;
+    font-size: clamp(18px, 5vw, 22px);
+    letter-spacing: .06em;
+    text-transform: uppercase;
+    text-decoration: none;
+    white-space: nowrap;
+    padding: 16px 26px;
+    border-radius: 999px;
+    box-shadow: 0 6px 0 var(--blue);
+    transition: transform .15s ease, box-shadow .15s ease;
+    animation: nudge 3s ease-in-out infinite;
+  }
+  .cta:hover { transform: translateY(3px); box-shadow: 0 3px 0 var(--blue); animation: none; }
+  .cta:active { transform: translateY(6px); box-shadow: 0 0 0 var(--blue); }
+  @keyframes nudge { 0%, 85%, 100% { transform: rotate(0); } 88% { transform: rotate(-3deg); } 92% { transform: rotate(3deg); } 96% { transform: rotate(-2deg); } }
+  .fine { display: block; margin-top: 16px; font-size: 13px; color: #a89ca3; }
+  body { overflow-x: hidden; overflow-y: auto; }
+
   @media (prefers-reduced-motion: reduce) {
     *, *::before, *::after { animation: none !important; transition: none !important; }
   }
@@ -190,7 +239,12 @@
       <span class="pct" id="pct">0%</span>
     </div>
 
-    <p class="sub">Something <strong>strong</strong> is on the way. Check back soon.</p>
+    <section class="wait">
+      <span class="wait-tag">While you wait...</span>
+      <p>The site's still warming up, but the community is already lifting. <strong>Come train with us free for 7 days.</strong></p>
+      <a class="cta" href="https://www.skool.com/stronggirlsmovement/about" target="_blank" rel="noopener">Start my free 7 days 💪</a>
+      <span class="fine">Join the Strong Girls Movement community on Skool</span>
+    </section>
   </main>
 
 <script>

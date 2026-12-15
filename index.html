@@ -11,12 +11,19 @@
 <style>
   /* Brand colors: change these three to re-color the whole site */
   :root {
-    --pink: #FFB4FA;
-    --blue: #6EF5FF;
-    --yellow: #FCFF6F;
-    --hot: var(--blue);
-    --ink: #121014;
-    --cream: #fff6ef;
+    --magenta: #C4007A;
+    --forest: #2F4A3A;
+    --blush: #F5D6DD;
+    --sage: #B7C2A8;
+    --bone: #FAF6F1;
+    --muted: #5d7064;
+    /* role names used below */
+    --pink: var(--magenta);
+    --blue: var(--forest);
+    --yellow: var(--magenta);
+    --hot: var(--forest);
+    --ink: var(--bone);
+    --cream: var(--forest);
   }
   * { box-sizing: border-box; margin: 0; padding: 0; }
   html, body { min-height: 100%; }
@@ -112,7 +119,7 @@
   .track {
     flex: 1;
     height: 16px;
-    background: #2a2530;
+    background: var(--blush);
     border-radius: 999px;
     overflow: hidden;
     margin: 0 4px;
@@ -141,7 +148,7 @@
     margin: 0 auto;
     font-size: 14px;
     font-weight: 600;
-    color: #cbbfc6;
+    color: var(--muted);
     min-height: 20px;
   }
   .pct { color: var(--yellow); font-variant-numeric: tabular-nums; }
@@ -149,7 +156,7 @@
   .sub {
     margin-top: 44px;
     font-size: 16px;
-    color: #a89ca3;
+    color: var(--muted);
   }
   .sub strong { color: var(--cream); }
   .ig {
@@ -168,7 +175,7 @@
     max-width: 460px;
     padding: 26px 24px 28px;
     border-radius: 22px;
-    background: rgba(255,255,255,.04);
+    background: #ffffff;
     border: 2px dashed var(--pink);
     position: relative;
   }
@@ -186,7 +193,7 @@
     border-radius: 6px;
     white-space: nowrap;
   }
-  .wait p { font-size: 16px; color: #d9cfd5; line-height: 1.5; margin-bottom: 20px; }
+  .wait p { font-size: 16px; color: var(--forest); line-height: 1.5; margin-bottom: 20px; }
   .wait p strong { color: var(--cream); }
   .cta {
     display: inline-block;
@@ -207,8 +214,12 @@
   .cta:hover { transform: translateY(3px); box-shadow: 0 3px 0 var(--blue); animation: none; }
   .cta:active { transform: translateY(6px); box-shadow: 0 0 0 var(--blue); }
   @keyframes nudge { 0%, 85%, 100% { transform: rotate(0); } 88% { transform: rotate(-3deg); } 92% { transform: rotate(3deg); } 96% { transform: rotate(-2deg); } }
-  .fine { display: block; margin-top: 16px; font-size: 13px; color: #a89ca3; }
+  .fine { display: block; margin-top: 16px; font-size: 13px; color: var(--muted); }
   body { overflow-x: hidden; overflow-y: auto; }
+  /* palette tweaks */
+  .b1 { background: var(--blush); opacity: .9; }
+  .b2 { background: var(--sage); opacity: .55; }
+  .plate.small { background: var(--sage); }
 
   @media (prefers-reduced-motion: reduce) {
     *, *::before, *::after { animation: none !important; transition: none !important; }

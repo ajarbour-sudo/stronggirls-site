@@ -106,7 +106,7 @@
   /* coach */
   .coach { display: flex; gap: 26px; align-items: flex-start; flex-wrap: wrap; }
   .coach .photo {
-    width: 170px; height: 210px; border-radius: 18px; flex-shrink: 0;
+    width: 200px; height: 250px; border-radius: 18px; flex-shrink: 0;
     background: linear-gradient(135deg, var(--pink), var(--blue));
     display: flex; align-items: center; justify-content: center; color: var(--ink);
     font-weight: 800; font-size: 13px; text-align: center; padding: 10px;
@@ -153,6 +153,23 @@
   details p { margin: 12px 0 0; font-size: 17px; }
 
   .final { text-align: center; }
+
+  /* photos */
+  .hero-inner { display: flex; flex-direction: column; align-items: center; gap: 34px; }
+  .hero-photo { width: 100%; max-width: 340px; aspect-ratio: 4/5; object-fit: cover; object-position: center 20%; border-radius: 26px; box-shadow: 0 10px 0 var(--pink); }
+  @media (min-width: 900px) {
+    .hero .wrap { max-width: 1080px; }
+    .hero-inner { flex-direction: row; text-align: left; gap: 56px; }
+    .hero-inner .copy { flex: 1; }
+    .hero .lede { margin-left: 0; }
+    .hero-photo { max-width: 400px; flex-shrink: 0; }
+  }
+  .feature-img { display: block; width: 100%; aspect-ratio: 4/3; object-fit: cover; border-radius: 22px; margin: 28px 0 8px; }
+  .feature-img.tall { aspect-ratio: 4/5; max-width: 460px; margin-left: auto; margin-right: auto; }
+  .photo-strip { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-top: 26px; }
+  .photo-strip img { width: 100%; aspect-ratio: 3/4; object-fit: cover; border-radius: 16px; }
+  @media (max-width: 640px) { .photo-strip { grid-template-columns: repeat(2, 1fr); } }
+
   footer { text-align: center; padding: 40px 22px 60px; color: var(--muted); font-size: 14px; }
   footer a { color: var(--cream); }
 
@@ -180,7 +197,8 @@
 <header class="hero">
   <div class="blob b1"></div>
   <div class="blob b2"></div>
-  <div class="wrap">
+  <div class="wrap hero-inner">
+    <div class="copy">
     <div class="tag">Strong Girls Movement</div>
     <h1>
       The 8-week
@@ -191,6 +209,8 @@
     <div class="start">Starts Monday, January 4</div>
     <a class="cta js-buy" href="#join">Save my spot</a>
     <span class="cta-note js-price-note">&nbsp;</span>
+    </div>
+    <img class="hero-photo" src="/images/oriana/pointing-in-rack.jpg" alt="Coach Oriana in her gym, pointing at the camera">
   </div>
 </header>
 
@@ -200,6 +220,7 @@
     <p>Maybe you played in high school or college. You had a coach, a schedule and a team counting on you. You knew what strong felt like.</p>
     <p>Now it's random workouts from your feed, a new app every January, and a nagging feeling that none of it adds up to anything.</p>
     <p><strong>You're not lost. You're just untethered.</strong> You don't need more motivation. You need a real program and a coach again.</p>
+    <img class="feature-img tall" src="/images/oriana/title-ix-wcws.jpg" alt="Coach Oriana at the Women's College World Series in a Title IX shirt" style="object-position:center 30%" loading="lazy">
   </div>
 </section>
 
@@ -230,12 +251,19 @@
       <div class="card"><div class="anton">The community</div><p>Train alongside other strong women starting the same day as you. <span class="tbd">Where it lives: Skool?</span></p></div>
       <div class="card"><div class="anton">Gym or home</div><p><span class="tbd">Confirm equipment needed</span></p></div>
     </div>
+    <div class="photo-strip">
+      <img src="/images/oriana/split-squat-pink.jpg" alt="Barbell split squat" loading="lazy">
+      <img src="/images/oriana/front-rack-squat.jpg" alt="Front rack barbell hold" loading="lazy">
+      <img src="/images/oriana/pull-up.jpg" alt="Pull-up" loading="lazy">
+      <img src="/images/oriana/sumo-deadlift.jpg" alt="Sumo deadlift" loading="lazy">
+    </div>
   </div>
 </section>
 
 <section class="band">
   <div class="wrap">
     <h2>How the 8 weeks <span class="pink">work</span></h2>
+    <img class="feature-img" src="/images/oriana/whiteboard-gym.jpg" alt="Oriana writing the day's workout on the gym whiteboard" style="object-position:center 40%" loading="lazy">
     <ul class="phases">
       <li><span class="wk">Week 1&ndash;2</span><p><strong>Build the habit.</strong> Learn the movements, own your form and start lighter than your ego wants.</p></li>
       <li><span class="wk">Week 3&ndash;5</span><p><strong>Build strength.</strong> Add weight, add reps. Track every number so you can see the progress.</p></li>
@@ -248,8 +276,7 @@
   <div class="wrap">
     <h2>Your coach</h2>
     <div class="coach">
-      <!-- Replace the placeholder with: <img src="/oriana.jpg" alt="Coach Oriana"> -->
-      <div class="photo">PHOTO OF ORIANA</div>
+      <div class="photo"><img src="/images/oriana/pink-sweater-portrait.jpg" alt="Coach Oriana" style="object-position:center 25%" loading="lazy"></div>
       <div class="bio">
         <p><strong>I'm Coach Oriana.</strong> I own a strength gym, and I coach women to lift with real, evidence-based programming. No gimmicks, no before-and-after photos, no shame.</p>
         <p>I program full-body, every time, and I'm obsessed with progressive overload. That's how you actually get stronger. Over 220,000 women follow along on Instagram, and this is the closest thing to training with me in person.</p>
@@ -317,6 +344,7 @@
   <div class="wrap">
     <h2>Don't start over. <span class="pink">Start strong.</span></h2>
     <p>January 4. Eight weeks. Let's go.</p>
+    <img class="feature-img tall" src="/images/oriana/barbell-split-squat.jpg" alt="Coach Oriana doing a barbell split squat" style="object-position:center 35%" loading="lazy">
     <a class="cta js-buy" href="#">Join the challenge</a>
   </div>
 </section>

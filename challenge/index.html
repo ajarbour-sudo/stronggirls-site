@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>The 8-Week New Year Challenge | Strong Girls Movement</title>
+<title>The Strong Start Challenge | Strong Girls Movement</title>
 <meta name="description" content="8 weeks of real, full-body strength programming with Coach Oriana. Starts Monday, January 4.">
 <!-- DRAFT: remove the next line when the page is final -->
 <meta name="robots" content="noindex">
@@ -153,6 +153,22 @@
   details p { margin: 12px 0 0; font-size: 17px; }
 
   .final { text-align: center; }
+  .score { width: 100%; border-collapse: collapse; margin: 8px 0 10px; font-size: 17px; }
+  .score td { padding: 10px 4px; border-bottom: 1px solid #2c2631; color: #e6dce1; }
+  .score td.pts { text-align: right; font-family: 'Anton', Impact, sans-serif; font-size: 22px; color: var(--yellow); white-space: nowrap; }
+  .score tr.total td { border-bottom: none; color: var(--cream); font-weight: 800; }
+  .score-cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px; margin-top: 10px; }
+  .score-cols h3 { font-family: 'Anton', Impact, sans-serif; font-weight: 400; text-transform: uppercase; font-size: 26px; color: var(--pink); margin-bottom: 4px; }
+  .score-cols .sub { font-size: 15px; color: var(--muted); margin-bottom: 6px; }
+  .prizes { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; margin: 30px 0 10px; }
+  .prize { border-radius: 20px; padding: 22px; text-align: center; color: var(--ink); }
+  .prize .anton { font-size: 46px; line-height: 1; }
+  .prize p { color: var(--ink); margin: 6px 0 0; font-size: 15px; font-weight: 600; }
+  .prize.gold { background: var(--yellow); }
+  .prize.silver { background: var(--blue); }
+  .prize.finish { background: var(--pink); }
+  .prize.finish .anton { font-size: 30px; padding: 8px 0; }
+
 
   /* photos */
   .hero-inner { display: flex; flex-direction: column; align-items: center; gap: 34px; }
@@ -201,12 +217,12 @@
     <div class="copy">
     <div class="tag">Strong Girls Movement</div>
     <h1>
-      The 8-week
-      <span class="l2">New Year</span>
+      The
+      <span class="l2">Strong Start</span>
       <span class="l3">Challenge</span>
     </h1>
-    <p class="lede">Real, full-body strength programming, coached by me. No random workouts. No starting over in February. Just 8 weeks of getting stronger, together.</p>
-    <div class="start">Starts Monday, January 4</div>
+    <p class="lede">Real, full-body strength programming, coached by me. 24 workouts, live coaching calls, form reviews and a scoreboard. No random workouts. No starting over in February. And the top score wins <strong class="yellow">$500</strong>.</p>
+    <div class="start">8 weeks &middot; Starts Monday, January 4</div>
     <a class="cta js-buy" href="#join">Save my spot</a>
     <span class="cta-note js-price-note">&nbsp;</span>
     </div>
@@ -244,12 +260,13 @@
 <section>
   <div class="wrap">
     <h2>What you <span class="yellow">get</span></h2>
-    <p><span class="tbd">PLACEHOLDER: confirm the exact deliverables</span></p>
     <div class="grid">
-      <div class="card"><div class="anton">8 weeks of programming</div><p>Full-body workouts, <span class="tbd">X</span> days a week, built on progressive overload so you get stronger every week.</p></div>
-      <div class="card"><div class="anton">Coaching from me</div><p><span class="tbd">Form reviews? Weekly check-ins? Live Q&amp;A?</span></p></div>
-      <div class="card"><div class="anton">The community</div><p>Train alongside other strong women starting the same day as you. <span class="tbd">Where it lives: Skool?</span></p></div>
-      <div class="card"><div class="anton">Gym or home</div><p><span class="tbd">Confirm equipment needed</span></p></div>
+      <div class="card"><div class="anton">24 coached workouts</div><p>3 full-body workouts a week, built on progressive overload and posted in our Skool community.</p></div>
+      <div class="card"><div class="anton">4 live coaching calls</div><p>Get coached by me, live. Can't make it? Watch the replay.</p></div>
+      <div class="card"><div class="anton">Form reviews</div><p>Send me a video every other week and I'll coach your technique, so you lift heavier, safely.</p></div>
+      <div class="card"><div class="anton">Testing + scoreboard</div><p>Test 5 lifts in week 1 and week 8 so you can see exactly how much stronger you got.</p></div>
+      <div class="card"><div class="anton">Weekly check-ins</div><p>A team to share wins with, every single week. You won't be doing this alone.</p></div>
+      <div class="card"><div class="anton">Cash prizes</div><p>$500 for first, $250 for second, plus a finisher prize from me for everyone who shows up.</p></div>
     </div>
     <div class="photo-strip">
       <img src="/images/oriana/split-squat-pink.jpg" alt="Barbell split squat" loading="lazy">
@@ -265,9 +282,9 @@
     <h2>How the 8 weeks <span class="pink">work</span></h2>
     <img class="feature-img" src="/images/oriana/whiteboard-gym.jpg" alt="Oriana writing the day's workout on the gym whiteboard" style="object-position:center 40%" loading="lazy">
     <ul class="phases">
-      <li><span class="wk">Week 1&ndash;2</span><p><strong>Build the habit.</strong> Learn the movements, own your form and start lighter than your ego wants.</p></li>
-      <li><span class="wk">Week 3&ndash;5</span><p><strong>Build strength.</strong> Add weight, add reps. Track every number so you can see the progress.</p></li>
-      <li><span class="wk">Week 6&ndash;8</span><p><strong>Prove it.</strong> Push your top sets and finish stronger than you started. <span class="tbd">Week-8 result: e.g. a lift goal or first pull-up</span></p></li>
+      <li><span class="wk">Week 1</span><p><strong>Set your baseline.</strong> Test your push-ups, pull-ups, split squat, RDL and broad jump, and fill out a short questionnaire. This is your starting line.</p></li>
+      <li><span class="wk">Week 2&ndash;7</span><p><strong>Build strength.</strong> Three workouts a week. Add weight, add reps, check in with the team. Form checks in weeks 2, 4 and 6.</p></li>
+      <li><span class="wk">Week 8</span><p><strong>Prove it.</strong> Retest the same five lifts and see how far you've come. Final form check, final scores, winners announced.</p></li>
     </ul>
   </div>
 </section>
@@ -294,13 +311,42 @@
   </div>
 </section>
 
-<section>
+<section id="scoring">
   <div class="wrap">
-    <div class="guarantee">
-      <div class="anton">The Show-Up Guarantee</div>
-      <p>Do the work and you'll get stronger. Complete at least 90% of your workouts, and if you're not stronger after 8 weeks, you get your money back.</p>
-      <p style="margin:0"><span class="tbd">PLACEHOLDER: confirm guarantee terms with Oriana</span></p>
+    <h2>How you <span class="yellow">win</span></h2>
+    <p>Half the competition is showing up. Half is what you accomplish because you showed up. <strong>Performance points are based on how much you improve, not where you start.</strong> A beginner can win this.</p>
+    <div class="score-cols">
+      <div>
+        <h3>Show up: 50 pts</h3>
+        <div class="sub">Participation</div>
+        <table class="score">
+          <tr><td>Workouts (1 per workout, done that week)</td><td class="pts">24</td></tr>
+          <tr><td>Weekly check-ins</td><td class="pts">8</td></tr>
+          <tr><td>Coaching calls (live or replay)</td><td class="pts">8</td></tr>
+          <tr><td>Form checks (weeks 2, 4, 6, 8)</td><td class="pts">4</td></tr>
+          <tr><td>Week 1 testing</td><td class="pts">3</td></tr>
+          <tr><td>Week 8 testing</td><td class="pts">3</td></tr>
+        </table>
+      </div>
+      <div>
+        <h3>Get stronger: 50 pts</h3>
+        <div class="sub">Improvement from week 1 to week 8</div>
+        <table class="score">
+          <tr><td>Push-ups</td><td class="pts">10</td></tr>
+          <tr><td>Pull-ups</td><td class="pts">10</td></tr>
+          <tr><td>Split squat</td><td class="pts">10</td></tr>
+          <tr><td>RDL</td><td class="pts">10</td></tr>
+          <tr><td>Broad jump</td><td class="pts">10</td></tr>
+          <tr class="total"><td>Total possible</td><td class="pts">100</td></tr>
+        </table>
+      </div>
     </div>
+    <div class="prizes">
+      <div class="prize gold"><div class="anton">$500</div><p>Highest score</p></div>
+      <div class="prize silver"><div class="anton">$250</div><p>Second highest</p></div>
+      <div class="prize finish"><div class="anton">Finisher prize</div><p>Everyone who finishes, from Coach O</p></div>
+    </div>
+    <p style="font-size:15px;color:var(--muted)"><strong>To finish:</strong> 20 of 24 workouts, week 1 and week 8 testing, 3 of 4 coaching calls and 6 of 8 weekly check-ins. Week 1 testing, week 8 testing and the questionnaire are required to be eligible for cash prizes.</p>
   </div>
 </section>
 
@@ -318,10 +364,12 @@
       </div>
       <p class="js-deadline" style="font-size:15px;margin:6px 0 0">until the pre-sale price ends</p>
       <ul class="checks includes">
-        <li>8 weeks of full-body strength programming</li>
-        <li>Coaching from Oriana <span class="tbd">format TBD</span></li>
-        <li>A community of women starting with you</li>
-        <li>The Show-Up Guarantee</li>
+        <li>24 full-body workouts over 8 weeks</li>
+        <li>4 live coaching calls with Oriana</li>
+        <li>Form reviews every other week</li>
+        <li>Week 1 and week 8 strength testing</li>
+        <li>Weekly check-ins and the Skool community</li>
+        <li>A shot at $500 and a finisher prize</li>
       </ul>
       <a class="cta js-buy" href="#">Join the challenge</a>
       <span class="cta-note">We start Monday, January 4</span>
@@ -333,10 +381,12 @@
   <div class="wrap">
     <h2>Questions</h2>
     <details><summary>I haven't trained in a while. Is this too much?</summary><p>No. The first two weeks are built to be almost easy on purpose. You'll start where you are and build from there.</p></details>
-    <details><summary>How much time does it take?</summary><p><span class="tbd">PLACEHOLDER: e.g. 3 workouts a week, about 45&ndash;60 minutes each</span></p></details>
+    <details><summary>How much time does it take?</summary><p>3 workouts a week <span class="tbd">about XX minutes each</span>, plus four coaching calls you can watch on replay. You can move a workout to a different day as long as you finish it that week.</p></details>
+    <details><summary>I'm not very strong yet. Can I really win?</summary><p>Yes. Half your score is just showing up, and the other half is how much you improve. Someone starting out often has the most room to grow.</p></details>
+    <details><summary>Do I have to compete?</summary><p>Everyone is scored, but you're never compared to anyone on day one. Plenty of women join for the coaching and the structure, and the scoreboard keeps them consistent.</p></details>
     <details><summary>Do I need a gym?</summary><p><span class="tbd">PLACEHOLDER: gym, home or both</span></p></details>
     <details><summary>What happens after I buy?</summary><p>You'll get a welcome email right away with everything you need, and you'll get access before we start on January 4.</p></details>
-    <details><summary>What if I miss a day?</summary><p>Life happens. Pick back up the next day. The guarantee only asks for 90% of workouts, not perfection.</p></details>
+    <details><summary>What if I miss a day?</summary><p>Life happens. Do it another day that same week and it still counts. To finish, you need 20 of 24 workouts, not perfection.</p></details>
   </div>
 </section>
 

@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The 8-Week New Year Challenge | Strong Girls Movement</title>
+<meta name="description" content="8 weeks of real, full-body strength programming with Coach Oriana. Starts Monday, January 4.">
+<!-- DRAFT: remove the next line when the page is final -->
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --pink: #FFB4FA;
+    --blue: #6EF5FF;
+    --yellow: #FCFF6F;
+    --ink: #121014;
+    --ink2: #1c1820;
+    --cream: #fff6ef;
+    --muted: #b9adb4;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    background: var(--ink);
+    color: var(--cream);
+    font-family: 'Inter', system-ui, sans-serif;
+    line-height: 1.6;
+    overflow-x: hidden;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 22px; position: relative; z-index: 1; }
+  section { padding: 72px 0; }
+  h1, h2, .anton {
+    font-family: 'Anton', Impact, sans-serif;
+    font-weight: 400;
+    text-transform: uppercase;
+    letter-spacing: .01em;
+    line-height: .98;
+  }
+  h1 { font-size: clamp(46px, 11vw, 96px); }
+  h2 { font-size: clamp(34px, 7vw, 56px); margin-bottom: 22px; }
+  p { font-size: 18px; color: #e6dce1; margin-bottom: 16px; }
+  strong { color: var(--cream); }
+  .pink { color: var(--pink); }
+  .blue { color: var(--blue); }
+  .yellow { color: var(--yellow); }
+
+  /* placeholder marker for unfinished copy */
+  .tbd {
+    background: var(--yellow);
+    color: var(--ink);
+    padding: 1px 6px;
+    border-radius: 4px;
+    font-weight: 800;
+    font-size: .9em;
+  }
+
+  /* hero */
+  .hero { position: relative; padding: 90px 0 70px; text-align: center; overflow: hidden; }
+  .blob { position: absolute; border-radius: 50%; filter: blur(70px); opacity: .32; z-index: 0; animation: float 12s ease-in-out infinite; }
+  .b1 { width: 380px; height: 380px; background: var(--pink); top: -100px; left: -120px; }
+  .b2 { width: 300px; height: 300px; background: var(--blue); bottom: -80px; right: -90px; animation-delay: -6s; }
+  @keyframes float { 0%,100% { transform: translate(0,0) scale(1); } 50% { transform: translate(40px,30px) scale(1.12); } }
+  .tag {
+    display: inline-block; font-weight: 800; font-size: 12px; letter-spacing: .22em;
+    text-transform: uppercase; color: var(--ink); background: var(--pink);
+    padding: 7px 15px; border-radius: 999px; margin-bottom: 26px;
+  }
+  .hero h1 .l2 { color: var(--pink); display: block; }
+  .hero h1 .l3 { color: var(--blue); display: block; }
+  .hero .lede { font-size: 20px; max-width: 560px; margin: 26px auto 0; }
+  .start { margin-top: 18px; font-weight: 800; color: var(--yellow); letter-spacing: .08em; text-transform: uppercase; font-size: 14px; }
+
+  /* buttons */
+  .cta {
+    display: inline-block; background: var(--pink); color: var(--ink);
+    font-family: 'Anton', Impact, sans-serif; font-size: clamp(19px, 5vw, 24px);
+    letter-spacing: .06em; text-transform: uppercase; text-decoration: none;
+    padding: 17px 30px; border-radius: 999px; box-shadow: 0 6px 0 var(--blue);
+    transition: transform .15s ease, box-shadow .15s ease; margin-top: 30px;
+  }
+  .cta:hover { transform: translateY(3px); box-shadow: 0 3px 0 var(--blue); }
+  .cta:active { transform: translateY(6px); box-shadow: 0 0 0 var(--blue); }
+  .cta-note { display: block; margin-top: 14px; font-size: 14px; color: var(--muted); }
+
+  /* lists */
+  .checks { list-style: none; margin: 10px 0 0; }
+  .checks li { position: relative; padding-left: 36px; margin-bottom: 16px; font-size: 18px; color: #e6dce1; }
+  .checks li::before { content: "\2713"; position: absolute; left: 0; top: 0; color: var(--ink); background: var(--blue); width: 24px; height: 24px; border-radius: 50%; font-weight: 800; font-size: 14px; display: flex; align-items: center; justify-content: center; margin-top: 3px; }
+  .checks.x li::before { content: "\2715"; background: var(--pink); }
+
+  .band { background: var(--ink2); }
+
+  /* cards */
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 16px; margin-top: 10px; }
+  .card { background: rgba(255,255,255,.04); border: 2px solid #2c2631; border-radius: 18px; padding: 22px; }
+  .card .anton { font-size: 24px; color: var(--pink); margin-bottom: 8px; }
+  .card p { font-size: 16px; margin: 0; }
+
+  .phases { list-style: none; margin-top: 10px; }
+  .phases li { display: flex; gap: 18px; padding: 18px 0; border-bottom: 1px solid #2c2631; }
+  .phases .wk { font-family: 'Anton', Impact, sans-serif; color: var(--yellow); font-size: 22px; min-width: 96px; text-transform: uppercase; }
+  .phases p { margin: 0; font-size: 17px; }
+
+  /* coach */
+  .coach { display: flex; gap: 26px; align-items: flex-start; flex-wrap: wrap; }
+  .coach .photo {
+    width: 170px; height: 210px; border-radius: 18px; flex-shrink: 0;
+    background: linear-gradient(135deg, var(--pink), var(--blue));
+    display: flex; align-items: center; justify-content: center; color: var(--ink);
+    font-weight: 800; font-size: 13px; text-align: center; padding: 10px;
+  }
+  .coach .photo img { width: 100%; height: 100%; object-fit: cover; border-radius: 18px; }
+  .coach .bio { flex: 1; min-width: 260px; }
+
+  /* testimonials */
+  .quote { background: rgba(255,180,250,.07); border-left: 4px solid var(--pink); border-radius: 12px; padding: 20px 22px; margin-bottom: 16px; }
+  .quote p { font-size: 17px; margin-bottom: 8px; }
+  .quote .who { font-size: 14px; color: var(--muted); font-weight: 600; }
+
+  /* guarantee */
+  .guarantee { border: 2px dashed var(--yellow); border-radius: 22px; padding: 30px 26px; text-align: center; }
+  .guarantee .anton { font-size: 30px; color: var(--yellow); margin-bottom: 12px; }
+
+  /* pricing */
+  .price-card {
+    background: var(--cream); color: var(--ink); border-radius: 26px;
+    padding: 38px 28px; text-align: center; box-shadow: 0 10px 0 var(--pink);
+  }
+  .price-card p { color: #3a3238; }
+  .price-card strong { color: var(--ink); }
+  .badge { display: inline-block; background: var(--ink); color: var(--yellow); font-weight: 800; font-size: 12px; letter-spacing: .2em; text-transform: uppercase; padding: 6px 14px; border-radius: 999px; }
+  .price { font-family: 'Anton', Impact, sans-serif; font-size: clamp(72px, 18vw, 110px); line-height: 1; margin: 18px 0 4px; }
+  .was { font-size: 20px; color: #7a6f76; text-decoration: line-through; font-weight: 600; }
+  .price-card .cta { box-shadow: 0 6px 0 var(--ink); }
+  .price-card .cta:hover { box-shadow: 0 3px 0 var(--ink); }
+  .price-card .cta-note { color: #6a5f66; }
+  .countdown { display: flex; justify-content: center; gap: 10px; margin: 22px 0 6px; }
+  .countdown div { background: var(--ink); color: var(--cream); border-radius: 12px; padding: 10px 0; width: 70px; }
+  .countdown .n { font-family: 'Anton', Impact, sans-serif; font-size: 30px; display: block; line-height: 1.1; }
+  .countdown .u { font-size: 11px; letter-spacing: .15em; text-transform: uppercase; color: var(--muted); }
+  .includes { text-align: left; margin: 26px auto 0; max-width: 420px; }
+  .includes li { color: #3a3238; }
+  .includes li::before { background: var(--pink); }
+
+  /* faq */
+  details { border-bottom: 1px solid #2c2631; padding: 18px 0; }
+  summary { cursor: pointer; font-weight: 800; font-size: 18px; list-style: none; display: flex; justify-content: space-between; gap: 16px; }
+  summary::-webkit-details-marker { display: none; }
+  summary::after { content: "+"; color: var(--pink); font-size: 24px; line-height: 1; }
+  details[open] summary::after { content: "\2212"; }
+  details p { margin: 12px 0 0; font-size: 17px; }
+
+  .final { text-align: center; }
+  footer { text-align: center; padding: 40px 22px 60px; color: var(--muted); font-size: 14px; }
+  footer a { color: var(--cream); }
+
+  @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+</style>
+</head>
+<body>
+
+<!-- ============================================================
+     CHECKOUT LINKS: paste the SamCart links here.
+     The page switches price automatically:
+       - until Dec 20, 11:59 pm CT  -> pre-sale ($175)
+       - until Jan 3, 11:59 pm CT   -> regular ($222)
+       - after that                 -> doors closed
+     ============================================================ -->
+<script>
+  window.CHALLENGE = {
+    presaleUrl: "https://REPLACE-WITH-SAMCART-PRESALE-LINK",
+    regularUrl: "https://REPLACE-WITH-SAMCART-REGULAR-LINK",
+    presaleEnds: "2026-12-21T05:59:59Z",  // Dec 20, 11:59:59 pm Central
+    doorsClose:  "2027-01-04T05:59:59Z"   // Jan 3, 11:59:59 pm Central
+  };
+</script>
+
+<header class="hero">
+  <div class="blob b1"></div>
+  <div class="blob b2"></div>
+  <div class="wrap">
+    <div class="tag">Strong Girls Movement</div>
+    <h1>
+      The 8-week
+      <span class="l2">New Year</span>
+      <span class="l3">Challenge</span>
+    </h1>
+    <p class="lede">Real, full-body strength programming, coached by me. No random workouts. No starting over in February. Just 8 weeks of getting stronger, together.</p>
+    <div class="start">Starts Monday, January 4</div>
+    <a class="cta js-buy" href="#join">Save my spot</a>
+    <span class="cta-note js-price-note">&nbsp;</span>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <h2>You used to be <span class="pink">the strong one.</span></h2>
+    <p>Maybe you played in high school or college. You had a coach, a schedule and a team counting on you. You knew what strong felt like.</p>
+    <p>Now it's random workouts from your feed, a new app every January, and a nagging feeling that none of it adds up to anything.</p>
+    <p><strong>You're not lost. You're just untethered.</strong> You don't need more motivation. You need a real program and a coach again.</p>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <h2>This is for you <span class="blue">if...</span></h2>
+    <ul class="checks">
+      <li>You want a plan that tells you exactly what to do each day</li>
+      <li>You're tired of "starting over" every January</li>
+      <li>You want to build real strength and muscle, not just burn calories</li>
+      <li>You want a coach who explains the why, not an influencer selling a look</li>
+    </ul>
+    <h2 style="margin-top:46px">It's not for you <span class="pink">if...</span></h2>
+    <ul class="checks x">
+      <li>You're looking for a crash diet or a 30-day "shred"</li>
+      <li>You want before-and-after photos and body shaming. You won't find that here.</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>What you <span class="yellow">get</span></h2>
+    <p><span class="tbd">PLACEHOLDER: confirm the exact deliverables</span></p>
+    <div class="grid">
+      <div class="card"><div class="anton">8 weeks of programming</div><p>Full-body workouts, <span class="tbd">X</span> days a week, built on progressive overload so you get stronger every week.</p></div>
+      <div class="card"><div class="anton">Coaching from me</div><p><span class="tbd">Form reviews? Weekly check-ins? Live Q&amp;A?</span></p></div>
+      <div class="card"><div class="anton">The community</div><p>Train alongside other strong women starting the same day as you. <span class="tbd">Where it lives: Skool?</span></p></div>
+      <div class="card"><div class="anton">Gym or home</div><p><span class="tbd">Confirm equipment needed</span></p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <h2>How the 8 weeks <span class="pink">work</span></h2>
+    <ul class="phases">
+      <li><span class="wk">Week 1&ndash;2</span><p><strong>Build the habit.</strong> Learn the movements, own your form and start lighter than your ego wants.</p></li>
+      <li><span class="wk">Week 3&ndash;5</span><p><strong>Build strength.</strong> Add weight, add reps. Track every number so you can see the progress.</p></li>
+      <li><span class="wk">Week 6&ndash;8</span><p><strong>Prove it.</strong> Push your top sets and finish stronger than you started. <span class="tbd">Week-8 result: e.g. a lift goal or first pull-up</span></p></li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Your coach</h2>
+    <div class="coach">
+      <!-- Replace the placeholder with: <img src="/oriana.jpg" alt="Coach Oriana"> -->
+      <div class="photo">PHOTO OF ORIANA</div>
+      <div class="bio">
+        <p><strong>I'm Coach Oriana.</strong> I own a strength gym, and I coach women to lift with real, evidence-based programming. No gimmicks, no before-and-after photos, no shame.</p>
+        <p>I program full-body, every time, and I'm obsessed with progressive overload. That's how you actually get stronger. Over 220,000 women follow along on Instagram, and this is the closest thing to training with me in person.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <h2>Strong girls <span class="blue">say...</span></h2>
+    <div class="quote"><p><span class="tbd">PLACEHOLDER: testimonial 1</span></p><div class="who">Name, location</div></div>
+    <div class="quote"><p><span class="tbd">PLACEHOLDER: testimonial 2</span></p><div class="who">Name, location</div></div>
+    <div class="quote"><p><span class="tbd">PLACEHOLDER: testimonial 3</span></p><div class="who">Name, location</div></div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="guarantee">
+      <div class="anton">The Show-Up Guarantee</div>
+      <p>Do the work and you'll get stronger. Complete at least 90% of your workouts, and if you're not stronger after 8 weeks, you get your money back.</p>
+      <p style="margin:0"><span class="tbd">PLACEHOLDER: confirm guarantee terms with Oriana</span></p>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="join">
+  <div class="wrap">
+    <div class="price-card">
+      <span class="badge js-badge">Pre-sale price</span>
+      <div class="price js-price">$175</div>
+      <div class="was js-was">$222</div>
+      <div class="countdown js-countdown" aria-live="polite">
+        <div><span class="n js-d">0</span><span class="u">days</span></div>
+        <div><span class="n js-h">0</span><span class="u">hrs</span></div>
+        <div><span class="n js-m">0</span><span class="u">min</span></div>
+        <div><span class="n js-s">0</span><span class="u">sec</span></div>
+      </div>
+      <p class="js-deadline" style="font-size:15px;margin:6px 0 0">until the pre-sale price ends</p>
+      <ul class="checks includes">
+        <li>8 weeks of full-body strength programming</li>
+        <li>Coaching from Oriana <span class="tbd">format TBD</span></li>
+        <li>A community of women starting with you</li>
+        <li>The Show-Up Guarantee</li>
+      </ul>
+      <a class="cta js-buy" href="#">Join the challenge</a>
+      <span class="cta-note">We start Monday, January 4</span>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Questions</h2>
+    <details><summary>I haven't trained in a while. Is this too much?</summary><p>No. The first two weeks are built to be almost easy on purpose. You'll start where you are and build from there.</p></details>
+    <details><summary>How much time does it take?</summary><p><span class="tbd">PLACEHOLDER: e.g. 3 workouts a week, about 45&ndash;60 minutes each</span></p></details>
+    <details><summary>Do I need a gym?</summary><p><span class="tbd">PLACEHOLDER: gym, home or both</span></p></details>
+    <details><summary>What happens after I buy?</summary><p>You'll get a welcome email right away with everything you need, and you'll get access before we start on January 4.</p></details>
+    <details><summary>What if I miss a day?</summary><p>Life happens. Pick back up the next day. The guarantee only asks for 90% of workouts, not perfection.</p></details>
+  </div>
+</section>
+
+<section class="final">
+  <div class="wrap">
+    <h2>Don't start over. <span class="pink">Start strong.</span></h2>
+    <p>January 4. Eight weeks. Let's go.</p>
+    <a class="cta js-buy" href="#">Join the challenge</a>
+  </div>
+</section>
+
+<footer>
+  &copy; Strong Girls Movement &middot; <a href="/">stronggirlsmovement</a>
+</footer>
+
+<script>
+  (function () {
+    var c = window.CHALLENGE;
+    var presaleEnds = new Date(c.presaleEnds).getTime();
+    var doorsClose = new Date(c.doorsClose).getTime();
+    var buttons = document.querySelectorAll('.js-buy');
+    var q = function (s) { return document.querySelector(s); };
+
+    function phase(now) {
+      if (now < presaleEnds) return 'presale';
+      if (now < doorsClose) return 'regular';
+      return 'closed';
+    }
+
+    function render() {
+      var now = Date.now();
+      var p = phase(now);
+      var url, target;
+
+      if (p === 'presale') {
+        url = c.presaleUrl; target = presaleEnds;
+        q('.js-badge').textContent = 'Pre-sale price';
+        q('.js-price').textContent = '$175';
+        q('.js-was').style.display = '';
+        q('.js-deadline').textContent = 'until the pre-sale price ends (Dec 20, 11:59 pm CT)';
+        q('.js-price-note').textContent = 'Pre-sale: $175 through Dec 20 (then $222)';
+      } else if (p === 'regular') {
+        url = c.regularUrl; target = doorsClose;
+        q('.js-badge').textContent = 'Doors close Jan 3';
+        q('.js-price').textContent = '$222';
+        q('.js-was').style.display = 'none';
+        q('.js-deadline').textContent = 'until doors close (Jan 3, 11:59 pm CT)';
+        q('.js-price-note').textContent = '$222 · Doors close January 3';
+      } else {
+        url = null; target = null;
+        q('.js-badge').textContent = 'Doors closed';
+        q('.js-price').textContent = 'Closed';
+        q('.js-was').style.display = 'none';
+        q('.js-countdown').style.display = 'none';
+        q('.js-deadline').textContent = 'This round has started. Follow along on Instagram for the next one.';
+        q('.js-price-note').textContent = 'Doors are closed for this round';
+      }
+
+      buttons.forEach(function (b) {
+        if (url) { b.href = b.closest('.hero') ? '#join' : url; b.style.display = ''; }
+        else { b.style.display = 'none'; }
+      });
+
+      if (target) {
+        var ms = Math.max(0, target - now);
+        var d = Math.floor(ms / 864e5), h = Math.floor(ms / 36e5) % 24,
+            m = Math.floor(ms / 6e4) % 60, s = Math.floor(ms / 1e3) % 60;
+        q('.js-d').textContent = d; q('.js-h').textContent = h;
+        q('.js-m').textContent = m; q('.js-s').textContent = s;
+      }
+    }
+
+    render();
+    setInterval(render, 1000);
+  })();
+</script>
+</body>
+</html>

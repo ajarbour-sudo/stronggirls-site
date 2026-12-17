@@ -158,6 +158,10 @@
 
   .final { text-align: center; }
   /* palette tweaks */
+  .stats { list-style: none; display: flex; gap: 10px; margin: 22px 0 0; justify-content: center; }
+  .stats li { background: #fff; border: 2px solid var(--sage); border-radius: 16px; padding: 10px 8px; font-size: 14px; font-weight: 600; color: var(--forest); line-height: 1.2; text-align: center; flex: 1 1 0; min-width: 0; max-width: 160px; }
+  .stats b { display: block; font-family: 'Anton', Impact, sans-serif; font-weight: 400; font-size: 28px; color: var(--magenta); }
+  @media (min-width: 900px) { .stats { justify-content: flex-start; } }
   .quote.feature { padding: 30px 28px; }
   .quote .pull { font-family: 'Anton', Impact, sans-serif; text-transform: uppercase; font-size: clamp(24px, 5vw, 32px); line-height: 1.15; color: var(--magenta); margin-bottom: 18px; }
   .b1 { background: var(--blush); opacity: .9; }
@@ -236,8 +240,13 @@
       <span class="l2">Strong Start</span>
       <span class="l3">Challenge</span>
     </h1>
-    <p class="lede">Real, full-body strength programming, coached by me. 24 workouts, live coaching calls, form reviews and a scoreboard. No random workouts. No starting over in February. And the top score wins <strong class="yellow">$500</strong>.</p>
-    <div class="start">8 weeks &middot; Starts Monday, January 4</div>
+    <p class="lede">On January 4 you test 5 lifts: push-ups, pull-ups, split squat, RDL and broad jump. Then you train with me 3 days a week for 8 weeks and retest. Half your score is showing up, half is how much you improve. <strong>Top score wins $500.</strong></p>
+    <ul class="stats">
+      <li><b>24</b>coached workouts</li>
+      <li><b>4</b>live calls with me</li>
+      <li><b>$500</b>top prize</li>
+    </ul>
+    <div class="start">8 weeks &middot; Starts Monday, January 4 &middot; Home or gym</div>
     <a class="cta js-buy" href="#join">Save my spot</a>
     <span class="cta-note js-price-note">&nbsp;</span>
     </div>

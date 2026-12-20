@@ -258,7 +258,7 @@
     </div>
     <div class="start">8 weeks &middot; Starts Monday, January 4</div>
     <div class="winner">Challenge winner takes home $500</div>
-    <a class="cta js-buy" href="#join">Save my spot</a>
+    <a class="cta js-buy" href="#join" data-spot="top">Save my spot</a>
     <span class="cta-note js-price-note">&nbsp;</span>
     </div>
     <img class="hero-photo" src="/images/oriana/pink-sweater-rack.jpg" alt="Coach Oriana smiling in a pink sweater, leaning on a pink barbell in her gym">
@@ -397,7 +397,7 @@
         <li>Weekly check-ins and the Skool community</li>
         <li>A shot at $500 and a finisher prize</li>
       </ul>
-      <a class="cta js-buy" href="#">Join the challenge</a>
+      <a class="cta js-buy" href="#" data-spot="pricing">Join the challenge</a>
       <span class="cta-note">We start Monday, January 4</span>
     </div>
   </div>
@@ -421,7 +421,7 @@
     <h2>Don't start over. <span class="pink">Start strong.</span></h2>
     <p>January 4. Eight weeks. Let's go.</p>
     <img class="feature-img tall" src="/images/oriana/barbell-split-squat-crop.jpg" alt="Coach Oriana doing a barbell split squat" style="object-position:center" loading="lazy">
-    <a class="cta js-buy" href="#">Join the challenge</a>
+    <a class="cta js-buy" href="#" data-spot="bottom">Join the challenge</a>
   </div>
 </section>
 
@@ -488,6 +488,18 @@
 
     render();
     setInterval(render, 1000);
+
+    // Click tracking (shows in Vercel > Analytics > Events)
+    buttons.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        if (!window.va) return;
+        var toCheckout = btn.getAttribute('href') !== '#join';
+        window.va('event', {
+          name: toCheckout ? 'Checkout click' : 'Save my spot click',
+          data: { spot: btn.dataset.spot || '', price: phase(Date.now()) }
+        });
+      });
+    });
   })();
 </script>
 </body>

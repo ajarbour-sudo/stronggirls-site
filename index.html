@@ -259,7 +259,7 @@
     <section class="wait">
       <span class="wait-tag">While you wait...</span>
       <p>The site's still warming up, but the community is already lifting. <strong>Come train with us free for 7 days.</strong></p>
-      <a class="cta" href="https://www.skool.com/stronggirlsmovement/about" target="_blank" rel="noopener">Start my free 7 days 💪</a>
+      <a class="cta" href="https://www.skool.com/stronggirlsmovement/about" target="_blank" rel="noopener" data-track="Free trial click" data-spot="homepage">Start my free 7 days 💪</a>
       <span class="fine">Join the Strong Girls Movement community on Skool</span>
     </section>
   </main>
@@ -299,6 +299,13 @@
     setTimeout(tick, 500 + Math.random() * 600);
   }
   setTimeout(tick, 400);
+</script>
+<script>
+  // Click tracking (shows in Vercel > Analytics > Events)
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest('[data-track]');
+    if (el && window.va) window.va('event', { name: el.dataset.track, data: { spot: el.dataset.spot || '' } });
+  });
 </script>
 </body>
 </html>

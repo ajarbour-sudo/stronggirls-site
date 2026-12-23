@@ -7,6 +7,21 @@
 </script>
 <script defer src="/_vercel/insights/script.js"></script>
 <!-- End Vercel Web Analytics -->
+<!-- Meta Pixel -->
+<script>
+  window.SGM_PIXEL_ID = '1752332652914707';
+  if (window.SGM_PIXEL_ID) {
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+    n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}
+    (window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', window.SGM_PIXEL_ID);
+    fbq('track', 'PageView');
+    fbq('track', 'ViewContent', { content_name: 'Strong Start Challenge' });
+  }
+</script>
+<!-- End Meta Pixel -->
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>The Strong Start Challenge | Strong Girls Movement</title>
@@ -492,8 +507,16 @@
     // Click tracking (shows in Vercel > Analytics > Events)
     buttons.forEach(function (btn) {
       btn.addEventListener('click', function () {
-        if (!window.va) return;
         var toCheckout = btn.getAttribute('href') !== '#join';
+        // Purchase itself is reported by SamCart, not this page
+        if (toCheckout && window.fbq) {
+          fbq('track', 'AddToCart', {
+            content_name: 'Strong Start Challenge',
+            value: phase(Date.now()) === 'presale' ? 175 : 222,
+            currency: 'USD'
+          });
+        }
+        if (!window.va) return;
         window.va('event', {
           name: toCheckout ? 'Checkout click' : 'Save my spot click',
           data: { spot: btn.dataset.spot || '', price: phase(Date.now()) }
